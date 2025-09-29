@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Basic Plan",
+    "price": "$29.99/month",
+    "id": 1,
+    "description": "Ideal for individuals who want to stay fit with essential gym access.",
+    "features": [
+      "Access to gym facilities during regular hours",
+      "Unlimited use of cardio equipment",
+      "1 Free personal training session (first month)",
+      "Access to basic fitness classes",
+      "Free Wi-fi access",
+      "Discount on additional personal training sessions",
+      "Access to locker rooms"
+    ]
+  },
+  {
+    "name": "Standard Plan",
+    "price": "$59.99/month",
+    "id": 2,
+    "description": "Great value for regular gym-goers, including flexible access and expanded class options.",
+    "features": [
+      "24/7 access to gym facilities",
+      "Unlimited use of all fitness equipment",
+      "3 Free personal training sessions (first month)",
+      "Access to all fitness classes (including specialty classes)",
+      "Free Wi-fi access",
+      "1 free guest pass per month",
+      "50% Discount on additional personal training sessions",
+      "Access to locker rooms and towel service"
+    ]
+  },
+  {
+    "name": "Premium Plan",
+    "price": "$99.99/month",
+    "id": 3,
+    "description": "The ultimate membership for dedicated individuals, offering full club access and premium services.",
+    "features": [
+      "24/7 access to gym facilities",
+      "Unlimited use of all fitness equipment",
+      "1 Free personal training session per month (ongoing benefit)",
+      "Access to all fitness classes (including exclusive workshops)",
+      "Free Wi-fi access",
+      "Unlimited guest passes (must be accompanied by member)",
+      "Free use of tanning beds and hydro-massage equipment",
+      "Access to VIP locker rooms and complimentary laundry service"
+    ]
+  }
+]

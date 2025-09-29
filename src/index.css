@@ -1,0 +1,13 @@
+/* 1. Import Google Fonts first */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* 2. Tailwind base */
+@import "tailwindcss";
+
+/* 3. DaisyUI plugin */
+@plugin "daisyui";
+
+/* 4. Custom styles */
+* {
+  font-family: "Poppins", sans-serif;
+}
